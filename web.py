@@ -163,4 +163,3 @@ st.caption(
 st.caption(
     "© 2026 Haroon Leather Shoes. All Rights Reserved."
 )
-.
